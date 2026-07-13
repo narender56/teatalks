@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TeaTalks icon">
+  <defs>
+    <linearGradient id="a" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18b7ff"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#f8fbff"/>
+  <path d="M18 20c0-5 4-9 9-9h10c5 0 9 4 9 9v4H18v-4Z" fill="#111827"/>
+  <path d="M21 23h22l-4 27H25l-4-27Z" fill="url(#a)"/>
+  <path d="M23 30h18l-2 16H25l-2-16Z" fill="#f8fbff" opacity=".94"/>
+  <path d="M43 33h5c4 0 7 3 7 7s-3 7-7 7h-5v-5h5a2 2 0 0 0 0-4h-5v-5Z" fill="#18b7ff"/>
+</svg>
