@@ -3,9 +3,9 @@ import type { ReactNode } from 'react';
 import { siteConfig } from './site-config';
 
 const metrics = [
-  { value: '30+', label: 'tea shops already ready to run' },
-  { value: '10K', label: 'people holding your product' },
-  { value: '7-21', label: 'day pilots built for fast proof' },
+  { value: '100+', label: 'partners ready for campaigns' },
+  { value: '100K', label: 'impressions holding your product' },
+  { value: '10 days', label: 'simple campaign program' },
 ];
 
 const campaignSamples = [
@@ -46,7 +46,7 @@ const carouselSamples = [...campaignSamples, ...campaignSamples];
 const whyItWorks = [
   {
     title: 'Daily habit, not a scroll',
-    body: "Tea cups sit in the customer's hand during a natural pause. That moment is calmer, more social, and easier to remember than another skipped feed ad.",
+    body: "Paper cups sit in the customer's hand during a natural pause. That moment is calmer, more social, and easier to remember than another skipped feed ad.",
   },
   {
     title: 'Hyperlocal by design',
@@ -203,8 +203,8 @@ function CupVisual() {
       </div>
       <div className="reach-panel">
         <span>Sample pilot</span>
-        <strong>10,000 people</strong>
-        <p>holding your product in their hands</p>
+        <strong>100K impressions</strong>
+        <p>across a focused 10 day partner program</p>
       </div>
     </div>
   );
@@ -266,27 +266,27 @@ function MathCard() {
   return (
     <div className="math-card">
       <div>
-        <span>Quick campaign math</span>
-        <strong>10,000 people</strong>
+        <span>Simple campaign math</span>
+        <strong>100K impressions</strong>
       </div>
       <dl>
         <div>
-          <dt>30 partner shops</dt>
-          <dd>330 people reached per shop</dd>
+          <dt>100 partners</dt>
+          <dd>Each partner serves at least 100 branded cups daily.</dd>
         </div>
         <div>
-          <dt>10 day pilot</dt>
-          <dd>33 people holding your product daily per shop</dd>
+          <dt>10,000 daily impressions</dt>
+          <dd>100 partners × 100 cups = 10,000 product-in-hand moments.</dd>
         </div>
         <div>
-          <dt>1 tea break = 1 held impression</dt>
-          <dd>plus table, group, and photo exposure</dd>
+          <dt>10 day program</dt>
+          <dd>That becomes 100,000 impressions holding your product.</dd>
         </div>
       </dl>
       <p>
-        Print what the campaign needs: logo, artwork, offer copy, coupon code,
-        short URL, WhatsApp number, trailer line, app install path, or a clean
-        brand message. The advertiser decides the final cup creative.
+        Example: 100 partners × 100 branded paper cups per day × 10 days =
+        100,000 impressions. That is 100K moments where your product is in
+        someone&apos;s hand, not just passing through a feed.
       </p>
     </div>
   );
@@ -367,7 +367,7 @@ export default function Home() {
       <Section
         id="math"
         eyebrow="Simple planning"
-        title="Quick math for buyers."
+        title="Simple math buyers understand."
       >
         <div className="math-layout">
           <MathCard />
