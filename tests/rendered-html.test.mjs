@@ -69,6 +69,9 @@ test("server-renders the TeaTalks marketing page", async () => {
     assert.match(html, /100K impressions/i);
     assert.match(html, /10 day program/i);
     assert.match(html, /100,000 impressions/i);
+    assert.match(html, /Coverage heat map/i);
+    assert.match(html, /hand-held impressions by area/i);
+    assert.match(html, /Office streets/i);
     assert.match(html, /Bandi/i);
     assert.match(html, /Stories/i);
     assert.match(html, /narenderv7@gmail\.com/i);

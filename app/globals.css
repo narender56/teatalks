@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import 'leaflet/dist/leaflet.css';
 
 :root {
   --background: #f7f9fc;
@@ -759,6 +760,132 @@ h3 {
   content: '';
 }
 
+.coverage-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(320px, 0.88fr);
+  gap: 18px;
+}
+
+.coverage-map-card,
+.coverage-panel {
+  border: 1px solid rgba(24, 23, 22, 0.11);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: 0 16px 38px rgba(15, 23, 42, 0.07);
+}
+
+.coverage-map-card {
+  position: relative;
+  min-height: 460px;
+  overflow: hidden;
+  background: #e7edf5;
+}
+
+.coverage-leaflet-map {
+  position: absolute;
+  inset: 0;
+  min-height: 460px;
+  z-index: 1;
+}
+
+.coverage-leaflet-map .leaflet-tile-pane {
+  filter: saturate(0.55) contrast(0.92) brightness(1.05);
+}
+
+.coverage-leaflet-map .leaflet-control-attribution,
+.coverage-leaflet-map .leaflet-control-zoom a {
+  border: 0;
+  color: #334155;
+  font-family: inherit;
+}
+
+.coverage-leaflet-map .leaflet-control-zoom {
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+}
+
+.coverage-map-label {
+  display: grid;
+  min-width: 56px;
+  min-height: 30px;
+  place-items: center;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  padding: 4px 9px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.2);
+  color: #0f172a;
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.coverage-map-label span {
+  color: #0f172a;
+  font-size: 0.92rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.18);
+}
+
+.leaflet-popup-content {
+  color: #334155;
+  font-family: inherit;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.coverage-panel {
+  padding: 30px;
+}
+
+.coverage-panel h3 {
+  font-size: clamp(1.8rem, 4vw, 3.1rem);
+  font-weight: 900;
+  line-height: 0.96;
+}
+
+.coverage-panel p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.62;
+}
+
+.coverage-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.coverage-list div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 12px;
+  border-top: 1px solid rgba(15, 23, 42, 0.1);
+  padding-top: 12px;
+}
+
+.coverage-list span {
+  color: #172033;
+  font-weight: 780;
+}
+
+.coverage-list strong {
+  color: var(--accent);
+  font-size: 1.25rem;
+  font-weight: 900;
+}
+
+.coverage-list small {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
 .testimonial-card {
   display: flex;
   width: min(410px, calc(100vw - 42px));
@@ -988,6 +1115,7 @@ h3 {
 @media (max-width: 960px) {
   .hero,
   .math-layout,
+  .coverage-layout,
   .pricing-band,
   .contact-footer {
     grid-template-columns: 1fr;
@@ -1021,6 +1149,11 @@ h3 {
 
   .use-case-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .coverage-map-card,
+  .coverage-leaflet-map {
+    min-height: 390px;
   }
 
   .pricing-band,
@@ -1161,6 +1294,15 @@ h3 {
     display: block;
     margin-top: 8px;
     text-align: left;
+  }
+
+  .coverage-map-card,
+  .coverage-leaflet-map {
+    min-height: 330px;
+  }
+
+  .coverage-panel {
+    padding: 24px;
   }
 
   .pricing-band,

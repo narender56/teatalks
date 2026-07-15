@@ -15,6 +15,6 @@ export const siteConfig = {
     email: 'narenderv7@gmail.com',
     phoneDisplay: '+91 8142742972',
     whatsappE164: '+918142742972',
-    location: 'India, launching with street tea vendor clusters',
+    location: 'India, launching with street-level partner clusters',
   },
 };

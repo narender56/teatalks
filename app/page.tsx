@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import type { ReactNode } from 'react';
+import { CoverageMap } from './components/CoverageMap';
 import { siteConfig } from './site-config';
 
 const metrics = [
@@ -50,7 +51,7 @@ const whyItWorks = [
   },
   {
     title: 'Hyperlocal by design',
-    body: 'Launch around colleges, offices, cinemas, tech parks, events, or high-street vendor clusters without buying the whole city.',
+    body: 'Launch around colleges, offices, cinemas, tech parks, events, or high-street partner clusters without buying the whole city.',
   },
   {
     title: 'Proof you can photograph',
@@ -58,7 +59,7 @@ const whyItWorks = [
   },
   {
     title: 'Lower-waste local reach',
-    body: 'TeaTalks uses a cup moment that is already happening. Instead of adding fuel-heavy roaming ads or piles of disposable flyers, the message lives on paper cups vendors already serve from.',
+    body: 'TeaTalks uses a cup moment that is already happening. Instead of adding fuel-heavy roaming ads or piles of disposable flyers, the message lives on paper cups partners already serve from.',
   },
 ];
 
@@ -100,7 +101,7 @@ const testimonials = [
   },
   {
     quote:
-      'The vendor gets a useful cup supply, the brand gets daily visibility, and customers get a coupon they can act on immediately.',
+      'The partner gets a useful cup supply, the brand gets daily visibility, and customers get a coupon they can act on immediately.',
     name: 'Retail marketer',
     role: 'New store opening',
   },
@@ -117,7 +118,7 @@ const testimonialLoop = [...testimonials, ...testimonials];
 const processSteps = [
   'Choose city area, audience, and cup quantity',
   'Approve the print-ready creative: logo, artwork, offer, coupon, short URL, phone number, or plain brand message',
-  'Distribute through matched vendor clusters',
+  'Distribute through matched partner clusters',
   'Track photos, scans, redemptions, and next-campaign learning',
 ];
 
@@ -377,7 +378,7 @@ export default function Home() {
             <p>
               TeaTalks does not need a giant first buy. Brands can test one
               neighborhood, collect real-world proof, then repeat the winning
-              cup design, offer, and vendor mix.
+              cup design, offer, and partner mix.
             </p>
             <ul>
               {processSteps.map((step) => (
@@ -386,6 +387,13 @@ export default function Home() {
             </ul>
           </div>
         </div>
+      </Section>
+
+      <Section
+        eyebrow="Coverage heat map"
+        title="Show buyers where the network is hot."
+      >
+        <CoverageMap />
       </Section>
 
       <Section eyebrow="Testimonials" title="Early signals from the street.">
@@ -397,7 +405,7 @@ export default function Home() {
           <p className="eyebrow">Pricing</p>
           <h2>Talk to us for campaign pricing.</h2>
           <p>
-            Pricing depends on city, quantity, cup size, print finish, vendor
+            Pricing depends on city, quantity, cup size, print finish, partner
             cluster, duration, print creative, and whether the campaign needs
             tracking, couponing, or only brand visibility.
           </p>

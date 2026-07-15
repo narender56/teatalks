@@ -26,7 +26,7 @@ export const legalPages = {
       },
       {
         title: 'Can we choose exact areas or shops?',
-        body: 'Campaigns are planned by city area and vendor cluster. Exact shop participation depends on vendor availability, daily cup volume, logistics, and campaign duration.',
+        body: 'Campaigns are planned by city area and partner cluster. Exact participation depends on partner availability, daily cup volume, logistics, and campaign duration.',
       },
       {
         title: 'How is performance measured?',
@@ -42,7 +42,7 @@ export const legalPages = {
       },
       {
         title: 'Is this more environment-friendly than other offline ads?',
-        body: 'TeaTalks is designed to use paper cup moments that already exist in daily vendor service. It can reduce the need for extra flyer drops or fuel-heavy roaming promotion, while still depending on responsible cup sourcing and local waste handling.',
+        body: 'TeaTalks is designed to use paper cup moments that already exist in daily partner service. It can reduce the need for extra flyer drops or fuel-heavy roaming promotion, while still depending on responsible cup sourcing and local waste handling.',
       },
     ],
   },
@@ -51,7 +51,7 @@ export const legalPages = {
     description: 'How TeaTalks plans and runs street-level cup advertising campaigns.',
     eyebrow: 'Campaign flow',
     intro:
-      'TeaTalks keeps pilots simple: pick an audience, prepare the cup creative, distribute through vendor clusters, and collect campaign proof.',
+      'TeaTalks keeps pilots simple: pick an audience, prepare the cup creative, distribute through partner clusters, and collect campaign proof.',
     sections: [
       {
         title: '1. Choose the campaign goal',
@@ -66,8 +66,8 @@ export const legalPages = {
         body: 'Print-ready creative can include logo, artwork, offer, short URL, coupon, WhatsApp number, movie line, app message, or a simple brand statement. The advertiser chooses what gets printed.',
       },
       {
-        title: '4. Distribute through vendors',
-        body: 'TeaTalks coordinates with participating street vendors and tracks the planned cup quantity and distribution window.',
+        title: '4. Distribute through partners',
+        body: 'TeaTalks coordinates with participating partners and tracks the planned cup quantity and distribution window.',
       },
       {
         title: '5. Share campaign proof',
@@ -94,13 +94,13 @@ export const legalPages = {
         title: 'How we use information',
         body: [
           'To respond to enquiries and prepare campaign proposals.',
-          'To coordinate printing, vendor distribution, reporting, and support.',
+          'To coordinate printing, partner distribution, reporting, and support.',
           'To maintain records of campaign communication and operational decisions.',
         ],
       },
       {
         title: 'Sharing',
-        body: 'TeaTalks may share necessary campaign information with printers, vendors, logistics partners, or service providers only to operate the requested campaign. TeaTalks does not sell personal contact information.',
+        body: 'TeaTalks may share necessary campaign information with printers, campaign partners, logistics partners, or service providers only to operate the requested campaign. TeaTalks does not sell personal contact information.',
       },
       {
         title: 'Retention',
@@ -129,7 +129,7 @@ export const legalPages = {
       },
       {
         title: 'Availability',
-        body: 'Vendor participation, exact locations, and distribution timelines depend on operational availability, weather, supply, local restrictions, and vendor cooperation.',
+        body: 'Partner participation, exact locations, and distribution timelines depend on operational availability, weather, supply, local restrictions, and partner cooperation.',
       },
       {
         title: 'Measurement',
@@ -150,15 +150,15 @@ export const legalPages = {
     description: 'Refund and cancellation guidance for TeaTalks campaign bookings.',
     eyebrow: 'Policy',
     intro:
-      'Because cup campaigns involve printing and vendor coordination, refund terms depend on campaign stage and committed costs.',
+      'Because cup campaigns involve printing and partner coordination, refund terms depend on campaign stage and committed costs.',
     sections: [
       {
         title: 'Before printing starts',
-        body: 'If cancellation happens before printing or vendor commitments begin, TeaTalks may refund eligible amounts after deducting design, planning, payment, and administrative costs already incurred.',
+        body: 'If cancellation happens before printing or partner commitments begin, TeaTalks may refund eligible amounts after deducting design, planning, payment, and administrative costs already incurred.',
       },
       {
         title: 'After printing starts',
-        body: 'Once printing, procurement, or vendor distribution commitments begin, refunds may be limited or unavailable because campaign costs are already committed.',
+        body: 'Once printing, procurement, or partner distribution commitments begin, refunds may be limited or unavailable because campaign costs are already committed.',
       },
       {
         title: 'Campaign changes',
